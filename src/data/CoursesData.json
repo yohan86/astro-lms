@@ -1,0 +1,35 @@
+{
+    "CoursesData":{
+        "MainTitle": "Courses",
+        "CoursesList":[
+            {
+                "title": "Learn spanish / 学习西班牙语",
+                "image": "course-1.jpg",
+                "intro": "In this course you are going to learn all the basics about Spanish using Chinese language. 你会免费收到西班牙语学习视频，课程，学习建议，拉美和西班牙文化的文章等。¡Vamos a empezar! Course co...",
+                "date": "2020-06-07",
+                "location" : "Delhi, India"
+            },
+            {
+                "title": "Open Source, the best tools.",
+                "image": "course-2.jpg",
+                "intro": "Open source is a term denoting that a product includes permission to use its source code, design documents, or content. It most commonly refers to the open-s...",
+                "date": "2025-06-15",
+                "location" : "Jakarta, Indonesia"
+            },
+            {
+                "title": "Open Source, the best tools.",
+                "image": "course-1.jpg",
+                "intro": "Open source is a term denoting that a product includes permission to use its source code, design documents, or content. It most commonly refers to the open-s...",
+                "date": "2025-06-15",
+                "location" : ""
+            },
+            {
+                "title": "Open Source, the best tools.",
+                "image": "course-2.jpg",
+                "intro": "Open source is a term denoting that a product includes permission to use its source code, design documents, or content. It most commonly refers to the open-s...",
+                "date": "2025-06-15",
+                "location" : ""
+            }
+        ]
+    }
+}

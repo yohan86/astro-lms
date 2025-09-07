@@ -1,0 +1,81 @@
+@import "tailwindcss";
+@import '@fortawesome/fontawesome-free/css/all.min.css';
+
+@theme{
+    --color-lightblue:#5AB6CC;
+}
+body{
+    @apply text-[#666] text-[16px];
+}
+a{
+    @apply cursor-pointer;
+}
+a:hover{
+    @apply hover:text-[#5a73ad];
+}
+h1,h3,h4{
+    @apply font-bold;
+}
+.transition-all{
+    transition: all 0.3s ease-in-out;
+}
+.transition-all-1s{
+    transition: all 1s ease-in-out;
+}
+
+/*header*/
+header{
+    border-bottom:1px solid #ccc;
+}
+.header-outer{
+    background-color:rgb(255 255 255/ 20%);
+    backdrop-filter: blur(6px);
+}
+.header-outer.fixed{
+    top:0;
+    left:0;
+    z-index:12;
+}
+/*block menu*/
+.blockMenues-wrapper li{
+    @apply w-1/6 h-[250px] content-center text-white mb-15;
+    transition: margin 0.3s ease-in-out;
+}
+.blockMenues-wrapper li:hover{
+    @apply opacity-[0.8]  mt-[-25px];
+}
+
+.section-title{
+    @apply relative  text-4xl mb-15;
+}
+.section-title:after{
+    content:"";
+    position:relative;
+    display:block;
+    width:70%;
+    height:2px;
+    margin:10px auto;
+    background-color: #FAC300;
+}
+/*course section*/
+.course-intro .title:after{
+    content:"";
+    position:relative;
+    display:block;
+    width:50%;
+    height:1px;
+    margin:20px auto 0;
+    background-color: #ccc; 
+}
+
+.course-item .image-wrapper:after{
+    content:"";
+    width:50px;
+    height:50px;
+    position:relative;
+    border-radius: 50%;
+    background:#ccc;
+}
+.course-item:hover .logo-icon{
+    transform:rotate(-18deg);
+}

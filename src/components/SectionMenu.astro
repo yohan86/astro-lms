@@ -1,0 +1,26 @@
+---
+const sectionMenu = [
+    {"name":"Blog", "url":"/", "image":"emailMenu.jpg"},
+    {"name":"Campus", "url":"/", "image":"student-b.jpg"},
+    {"name":"Courses", "url":"/", "image":"courses.jpg"},
+    {"name":"Testimonials", "url":"/", "image":"testimonial.jpg"},
+    {"name":"Videos", "url":"/", "image":"video.jpg"},
+]
+---
+<div class="wrapper w-full bg-[url(/images/work-space.jpg)] bg-cover bg-center bg-no-repeat bg-fixed">
+    <div id="section-menu-wrapper" class="flex flex-col w-full max-w-[1002px] m-auto pb-10 items-center">
+        <h2 class="section-title font-normal pt-15 !mb-8">Sections</h2>
+        <div class="sec-menuu-wrapper flex flex-row gap-12">
+            {sectionMenu.map(menu => (
+                <div class="sec-menu-item flex flex-col items-center group">
+                    <div 
+                        style={`background-image:url(/images/sectionMenus/${menu.image})`} 
+                        class="img-block rounded-[50%] w-[100px] h-[100px] bg-cover bg-center bg-no-repeat border-2 border-[#666] transition-transform duration-300 group-hover:scale-110 group-hover:opacity-[0.6]">
+                            <a class="block w-full h-full" href={menu.url}></a>
+                    </div>
+                    <h4 class="text-[22px] !font-normal my-5 text-lightblue"><a href={menu.url}>{menu.name}</a></h4>
+                </div>
+            ))}
+        </a>    
+    </div>
+</div>

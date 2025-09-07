@@ -1,0 +1,17 @@
+---
+const socialMedias = [
+    {"url": "www.instagram.com", "icon":"fa-instagram", "name":"Instagram"},
+    {"url": "www.facebook.com", "icon":"fa-facebook-f", "name":"Facebook"},
+    {"url": "www.youtube.com", "icon":"fa-youtube", "name":"Youtube"},
+    {"url": "www.twitter.com", "icon":"fa-twitter", "name":"Twitter"},
+    {"url": "www.tiktok.com", "icon":"fa-tiktok", "name":"Tiktok"}
+]
+---
+
+<section id="social-media-wrapper">
+    <ul class="flex flex-row gap-5">
+        {socialMedias.map(item=>(
+            <li><a href={item.url} title={item.name}><i class={`fa-brands text-[14px] ${item.icon}`}></i></a></li>
+        ))}
+    </ul>
+</section>

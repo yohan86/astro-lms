@@ -1,0 +1,18 @@
+---
+const blockMenues = [
+    {"name":"Courses", "url":"/", "bg":"#345f7b"},
+    {"name":"Template tour", "url":"/", "bg":"#42cbdb"},
+    {"name":"Download", "url":"/", "bg":"#b84030"},
+    {"name":"Documentation", "url":"/", "bg":"#bd4e3f"},
+    {"name":"Campus", "url":"/", "bg":"#e6a10e"},
+    {"name":"Contact us", "url":"/", "bg":"#f0bc0d"}
+]
+---
+
+<ul class="blockMenues-wrapper flex flex-row w-full mb-5">
+    {blockMenues.map(menu=>(
+        <li style={`background:${menu.bg}`}>
+            <a class="grid w-full h-full content-center justify-center font-bold" href={menu.url} title={menu.name}>{menu.name}</a>
+        </li>
+    ))}
+</ul>

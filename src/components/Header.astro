@@ -1,0 +1,32 @@
+---
+import ContactInfo from "./ContactInfo.astro";
+import NavBar from "./NavBar.astro";
+import SocialMedia from "./SocialMedia.astro";
+---
+
+<header class="w-full">
+    <div class="flex justify-between h-10 bg-[#F3F8FC] pt-2 px-10">
+        <ContactInfo />
+        <SocialMedia />
+    </div>
+    <div class="header-outer w-full">
+        <div class="header-wrapper flex justify-between w-full max-w-[980px] m-auto py-5">
+            <div class="logo"><img src="./images/logo.png" /></div>
+            <NavBar />
+        </div>
+    </div>
+</header>
+<script>
+    document.addEventListener("DOMContentLoaded", ()=> {
+        const header = document.querySelector(".header-outer");
+        window.addEventListener("scroll", ()=> {
+            const hederScrollTop = header?.offsetTop;
+            console.log(hederScrollTop);
+            if(window.scrollY > 40){
+                header?.classList.add("fixed");
+            }else{
+                header?.classList.remove("fixed");
+            }
+        });
+    });
+</script>

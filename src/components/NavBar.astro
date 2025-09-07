@@ -1,0 +1,15 @@
+---
+const navItems = [
+    {"path": "/", "menu":"Home"},
+    {"path": "/Contact", "menu":"Contact"},
+    {"path": "/About", "menu":"About"}
+]
+
+---    
+<nav>
+    <ul class="flex gap-5 uppercase font-bold text-[#666]"> 
+    {navItems.map(item=>(
+        <li><a>{item.menu}</a></li>
+    ))}
+    </ul>  
+</nav>

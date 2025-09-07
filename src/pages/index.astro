@@ -1,4 +1,9 @@
 ---
+
+import BlockMenu from '../components/BlockMenu.astro';
+import Courses from '../components/Courses.astro';
+import Hero from '../components/Hero.astro';
+import SectionMenu from '../components/SectionMenu.astro';
 import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
 
@@ -7,5 +12,9 @@ import Layout from '../layouts/Layout.astro';
 ---
 
 <Layout>
+	<Hero />
 	<Welcome />
+	<BlockMenu />
+	<Courses />
+	<SectionMenu />
 </Layout>
